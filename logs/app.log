@@ -1,0 +1,465 @@
+{"timestamp": "2026-06-29T19:52:32.091808Z", "level": "INFO", "module": "main", "message": "Logging to file: /app/logs/app.log", "pathname": "/app/app/main.py", "lineno": 68}
+{"timestamp": "2026-06-29T19:52:32.097475Z", "level": "INFO", "module": "main", "message": "Load generator started, creating orders every 5 seconds", "pathname": "/app/app/main.py", "lineno": 231}
+{"timestamp": "2026-06-29T19:52:32.157813Z", "level": "INFO", "module": "main", "message": "Auto-generated order 221 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:52:32.212088Z", "level": "INFO", "module": "main", "message": "Auto-generated order 222 - Jeans ($50.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:52:37.360361Z", "level": "INFO", "module": "main", "message": "Auto-generated order 223 - Shoes ($300.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:52:42.423003Z", "level": "INFO", "module": "main", "message": "Auto-generated order 224 - Jeans ($200.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:52:42.481121Z", "level": "INFO", "module": "main", "message": "Auto-generated order 225 - Headphones ($100.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:52:42.553655Z", "level": "INFO", "module": "main", "message": "Auto-generated order 226 - T-shirt ($100.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:52:48.397060Z", "level": "INFO", "module": "main", "message": "Auto-generated order 227 - Jacket ($320.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:52:54.385025Z", "level": "INFO", "module": "main", "message": "Auto-generated order 228 - Phone ($2500.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:52:54.440566Z", "level": "INFO", "module": "main", "message": "Auto-generated order 229 - Charger ($50.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:00.129625Z", "level": "INFO", "module": "main", "message": "Auto-generated order 230 - T-shirt ($100.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:00.191600Z", "level": "INFO", "module": "main", "message": "Auto-generated order 231 - T-shirt ($40.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:00.244365Z", "level": "INFO", "module": "main", "message": "Auto-generated order 232 - Jacket ($240.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:05.297264Z", "level": "INFO", "module": "main", "message": "Auto-generated order 233 - Shoes ($180.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:10.363034Z", "level": "INFO", "module": "main", "message": "Auto-generated order 234 - Python Book ($225.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:10.420687Z", "level": "INFO", "module": "main", "message": "Auto-generated order 235 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:15.855861Z", "level": "INFO", "module": "main", "message": "Auto-generated order 236 - History Book ($150.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:21.211074Z", "level": "INFO", "module": "main", "message": "Auto-generated order 237 - Jacket ($240.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:21.269206Z", "level": "INFO", "module": "main", "message": "Auto-generated order 238 - Python Book ($180.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:21.327316Z", "level": "INFO", "module": "main", "message": "Auto-generated order 239 - Python Book ($180.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:26.455805Z", "level": "INFO", "module": "main", "message": "Auto-generated order 240 - Tablet ($1500.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:26.510312Z", "level": "INFO", "module": "main", "message": "Auto-generated order 241 - T-shirt ($100.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:26.568505Z", "level": "INFO", "module": "main", "message": "Auto-generated order 242 - Novel ($50.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:31.876274Z", "level": "INFO", "module": "main", "message": "Auto-generated order 243 - Jeans ($50.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:31.933918Z", "level": "INFO", "module": "main", "message": "Auto-generated order 244 - Tablet ($900.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:37.637046Z", "level": "INFO", "module": "main", "message": "Auto-generated order 245 - Shoes ($240.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:37.694366Z", "level": "INFO", "module": "main", "message": "Auto-generated order 246 - Hat ($75.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:43.814481Z", "level": "INFO", "module": "main", "message": "Auto-generated order 247 - Phone ($2000.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:49.261266Z", "level": "INFO", "module": "main", "message": "Auto-generated order 248 - Jeans ($200.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:49.319086Z", "level": "INFO", "module": "main", "message": "Auto-generated order 249 - Python Book ($45.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:49.376157Z", "level": "INFO", "module": "main", "message": "Auto-generated order 250 - Laptop ($4000.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:53:54.445683Z", "level": "INFO", "module": "main", "message": "Auto-generated order 251 - Shoes ($120.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:00.152206Z", "level": "INFO", "module": "main", "message": "Auto-generated order 252 - Python Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:05.233972Z", "level": "INFO", "module": "main", "message": "Auto-generated order 253 - History Book ($30.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:05.283567Z", "level": "INFO", "module": "main", "message": "Auto-generated order 254 - Novel ($25.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:10.672935Z", "level": "INFO", "module": "main", "message": "Auto-generated order 255 - Charger ($125.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:10.731788Z", "level": "INFO", "module": "main", "message": "Auto-generated order 256 - Headphones ($100.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:16.150459Z", "level": "INFO", "module": "main", "message": "Auto-generated order 257 - Headphones ($100.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:16.202549Z", "level": "INFO", "module": "main", "message": "Auto-generated order 258 - Shoes ($120.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:16.260659Z", "level": "INFO", "module": "main", "message": "Auto-generated order 259 - Python Book ($135.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:22.026383Z", "level": "INFO", "module": "main", "message": "Auto-generated order 260 - Phone ($2000.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:22.095770Z", "level": "INFO", "module": "main", "message": "Auto-generated order 261 - Python Book ($180.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:27.148925Z", "level": "INFO", "module": "main", "message": "Auto-generated order 262 - Phone ($1000.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:27.205933Z", "level": "INFO", "module": "main", "message": "Auto-generated order 263 - Tablet ($600.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:32.265262Z", "level": "INFO", "module": "main", "message": "Auto-generated order 264 - Jacket ($160.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:38.011719Z", "level": "INFO", "module": "main", "message": "Auto-generated order 265 - Python Book ($45.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:38.069311Z", "level": "INFO", "module": "main", "message": "Auto-generated order 266 - Novel ($125.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:38.133359Z", "level": "INFO", "module": "main", "message": "Auto-generated order 267 - Shoes ($240.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:43.201954Z", "level": "INFO", "module": "main", "message": "Auto-generated order 268 - Phone ($2500.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:43.260198Z", "level": "INFO", "module": "main", "message": "Auto-generated order 269 - Laptop ($1600.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:43.317383Z", "level": "INFO", "module": "main", "message": "Auto-generated order 270 - Headphones ($500.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:49.250461Z", "level": "INFO", "module": "main", "message": "Auto-generated order 271 - Tablet ($1200.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:49.306812Z", "level": "INFO", "module": "main", "message": "Auto-generated order 272 - Laptop ($2400.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:54.396892Z", "level": "INFO", "module": "main", "message": "Auto-generated order 273 - Cookbook ($70.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:54.458652Z", "level": "INFO", "module": "main", "message": "Auto-generated order 274 - Python Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:59.508471Z", "level": "INFO", "module": "main", "message": "Auto-generated order 275 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:54:59.566530Z", "level": "INFO", "module": "main", "message": "Auto-generated order 276 - Tablet ($1200.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:05.556704Z", "level": "INFO", "module": "main", "message": "Auto-generated order 277 - Python Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:10.694449Z", "level": "INFO", "module": "main", "message": "Auto-generated order 278 - Hat ($60.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:10.752258Z", "level": "INFO", "module": "main", "message": "Auto-generated order 279 - Python Book ($135.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:10.809645Z", "level": "INFO", "module": "main", "message": "Auto-generated order 280 - Jeans ($150.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:15.867440Z", "level": "INFO", "module": "main", "message": "Auto-generated order 281 - T-shirt ($60.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:15.925201Z", "level": "INFO", "module": "main", "message": "Auto-generated order 282 - Novel ($100.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:21.992686Z", "level": "INFO", "module": "main", "message": "Auto-generated order 283 - Novel ($50.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:22.063048Z", "level": "INFO", "module": "main", "message": "Auto-generated order 284 - History Book ($150.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:27.729018Z", "level": "INFO", "module": "main", "message": "Auto-generated order 285 - Headphones ($500.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:27.792512Z", "level": "INFO", "module": "main", "message": "Auto-generated order 286 - Jacket ($160.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:27.844471Z", "level": "INFO", "module": "main", "message": "Auto-generated order 287 - History Book ($30.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:32.950805Z", "level": "INFO", "module": "main", "message": "Auto-generated order 288 - T-shirt ($80.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:33.020894Z", "level": "INFO", "module": "main", "message": "Auto-generated order 289 - Python Book ($225.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:33.076850Z", "level": "INFO", "module": "main", "message": "Auto-generated order 290 - History Book ($120.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:38.192811Z", "level": "INFO", "module": "main", "message": "Auto-generated order 291 - Jeans ($150.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:43.629793Z", "level": "INFO", "module": "main", "message": "Auto-generated order 292 - Phone ($2500.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:43.688464Z", "level": "INFO", "module": "main", "message": "Auto-generated order 293 - Jeans ($200.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:43.745211Z", "level": "INFO", "module": "main", "message": "Auto-generated order 294 - Headphones ($200.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:48.820704Z", "level": "INFO", "module": "main", "message": "Auto-generated order 295 - T-shirt ($60.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:48.885185Z", "level": "INFO", "module": "main", "message": "Auto-generated order 296 - Laptop ($1600.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:48.937152Z", "level": "INFO", "module": "main", "message": "Auto-generated order 297 - Charger ($25.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:54.815197Z", "level": "INFO", "module": "main", "message": "Auto-generated order 298 - Novel ($75.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:54.871509Z", "level": "INFO", "module": "main", "message": "Auto-generated order 299 - Headphones ($300.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:55:54.927479Z", "level": "INFO", "module": "main", "message": "Auto-generated order 300 - Phone ($500.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:00.629281Z", "level": "INFO", "module": "main", "message": "Auto-generated order 301 - Python Book ($45.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:00.685735Z", "level": "INFO", "module": "main", "message": "Auto-generated order 302 - Hat ($30.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:00.749025Z", "level": "INFO", "module": "main", "message": "Auto-generated order 303 - Jacket ($400.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:05.806646Z", "level": "INFO", "module": "main", "message": "Auto-generated order 304 - Jacket ($320.0)", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:07.681088Z", "level": "INFO", "module": "main", "message": "Logging to file: /app/logs/app.log", "pathname": "/app/app/main.py", "lineno": 66}
+{"timestamp": "2026-06-29T19:56:07.688840Z", "level": "INFO", "module": "main", "message": "Load generator started, creating orders every 5 seconds", "pathname": "/app/app/main.py", "lineno": 253}
+{"timestamp": "2026-06-29T19:56:07.749463Z", "level": "INFO", "module": "main", "message": "Auto-generated order 305 - Novel ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:07.827458Z", "level": "INFO", "module": "main", "message": "Auto-generated order 306 - Tablet ($1200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:13.277476Z", "level": "INFO", "module": "main", "message": "Auto-generated order 307 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:13.335661Z", "level": "INFO", "module": "main", "message": "Auto-generated order 308 - Charger ($25.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:15.116125Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:15.119334Z", "level": "WARNING", "module": "main", "message": "Healthcheck slow response, sleeping for 4.74s", "pathname": "/app/app/main.py", "lineno": 206}
+{"timestamp": "2026-06-29T19:56:19.030230Z", "level": "INFO", "module": "main", "message": "Auto-generated order 309 - T-shirt ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:19.085423Z", "level": "INFO", "module": "main", "message": "Auto-generated order 310 - Jacket ($320.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:19.859004Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=4.740s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:19.862140Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:19.863666Z", "level": "WARNING", "module": "main", "message": "Healthcheck slow response, sleeping for 2.22s", "pathname": "/app/app/main.py", "lineno": 206}
+{"timestamp": "2026-06-29T19:56:22.084818Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=2.221s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:22.088218Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:22.090653Z", "level": "WARNING", "module": "main", "message": "Healthcheck returning 503 (unhealthy)", "pathname": "/app/app/main.py", "lineno": 211}
+{"timestamp": "2026-06-29T19:56:22.091298Z", "level": "WARNING", "module": "main", "message": "HTTP error 503 on /health", "pathname": "/app/app/main.py", "lineno": 92}
+{"timestamp": "2026-06-29T19:56:22.099174Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:22.100461Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:22.101658Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:22.102841Z", "level": "WARNING", "module": "main", "message": "Healthcheck slow response, sleeping for 4.39s", "pathname": "/app/app/main.py", "lineno": 206}
+{"timestamp": "2026-06-29T19:56:24.164870Z", "level": "INFO", "module": "main", "message": "Auto-generated order 311 - Python Book ($135.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:24.217006Z", "level": "INFO", "module": "main", "message": "Auto-generated order 312 - Laptop ($800.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:26.491812Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=4.389s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T19:56:29.275528Z", "level": "INFO", "module": "main", "message": "Auto-generated order 313 - Charger ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:29.332204Z", "level": "INFO", "module": "main", "message": "Auto-generated order 314 - History Book ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:34.928627Z", "level": "INFO", "module": "main", "message": "Auto-generated order 315 - Shoes ($240.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:34.994311Z", "level": "INFO", "module": "main", "message": "Auto-generated order 316 - Novel ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:35.050907Z", "level": "INFO", "module": "main", "message": "Auto-generated order 317 - Novel ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:40.447697Z", "level": "INFO", "module": "main", "message": "Auto-generated order 318 - Python Book ($225.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:40.502332Z", "level": "INFO", "module": "main", "message": "Auto-generated order 319 - Novel ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:40.561420Z", "level": "INFO", "module": "main", "message": "Auto-generated order 320 - Hat ($30.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:45.762679Z", "level": "INFO", "module": "main", "message": "Auto-generated order 321 - Charger ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:51.118861Z", "level": "INFO", "module": "main", "message": "Auto-generated order 322 - Cookbook ($70.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:51.176616Z", "level": "INFO", "module": "main", "message": "Auto-generated order 323 - Phone ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:56.248276Z", "level": "INFO", "module": "main", "message": "Auto-generated order 324 - Novel ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:56:56.304059Z", "level": "INFO", "module": "main", "message": "Auto-generated order 325 - Shoes ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:01.665649Z", "level": "INFO", "module": "main", "message": "Auto-generated order 326 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:01.724101Z", "level": "INFO", "module": "main", "message": "Auto-generated order 327 - Jacket ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:07.365838Z", "level": "INFO", "module": "main", "message": "Auto-generated order 328 - Charger ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:07.429392Z", "level": "INFO", "module": "main", "message": "Auto-generated order 329 - Headphones ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:12.640595Z", "level": "INFO", "module": "main", "message": "Auto-generated order 330 - Phone ($500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:12.697936Z", "level": "INFO", "module": "main", "message": "Auto-generated order 331 - Python Book ($45.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:12.753759Z", "level": "INFO", "module": "main", "message": "Auto-generated order 332 - History Book ($30.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:17.818874Z", "level": "INFO", "module": "main", "message": "Auto-generated order 333 - Novel ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:17.874531Z", "level": "INFO", "module": "main", "message": "Auto-generated order 334 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:23.470956Z", "level": "INFO", "module": "main", "message": "Auto-generated order 335 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:23.535172Z", "level": "INFO", "module": "main", "message": "Auto-generated order 336 - Tablet ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:29.303383Z", "level": "INFO", "module": "main", "message": "Auto-generated order 337 - Shoes ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:29.369945Z", "level": "INFO", "module": "main", "message": "Auto-generated order 338 - Tablet ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:29.426869Z", "level": "INFO", "module": "main", "message": "Auto-generated order 339 - Headphones ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:34.998701Z", "level": "INFO", "module": "main", "message": "Auto-generated order 340 - Laptop ($2400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:35.055991Z", "level": "INFO", "module": "main", "message": "Auto-generated order 341 - T-shirt ($40.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:40.238006Z", "level": "INFO", "module": "main", "message": "Auto-generated order 342 - Headphones ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:40.295875Z", "level": "INFO", "module": "main", "message": "Auto-generated order 343 - Python Book ($135.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:45.931443Z", "level": "INFO", "module": "main", "message": "Auto-generated order 344 - Laptop ($1600.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:45.996418Z", "level": "INFO", "module": "main", "message": "Auto-generated order 345 - Laptop ($800.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:51.388122Z", "level": "INFO", "module": "main", "message": "Auto-generated order 346 - Python Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:51.438165Z", "level": "INFO", "module": "main", "message": "Auto-generated order 347 - Shoes ($240.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:57:56.897833Z", "level": "INFO", "module": "main", "message": "Auto-generated order 348 - Jacket ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:02.425616Z", "level": "INFO", "module": "main", "message": "Auto-generated order 349 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:02.483767Z", "level": "INFO", "module": "main", "message": "Auto-generated order 350 - Charger ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:02.557476Z", "level": "INFO", "module": "main", "message": "Auto-generated order 351 - Hat ($30.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:07.764023Z", "level": "INFO", "module": "main", "message": "Auto-generated order 352 - History Book ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:07.823375Z", "level": "INFO", "module": "main", "message": "Auto-generated order 353 - Novel ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:07.878871Z", "level": "INFO", "module": "main", "message": "Auto-generated order 354 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:13.054347Z", "level": "INFO", "module": "main", "message": "Auto-generated order 355 - Shoes ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:18.306062Z", "level": "INFO", "module": "main", "message": "Auto-generated order 356 - Novel ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:18.369822Z", "level": "INFO", "module": "main", "message": "Auto-generated order 357 - Novel ($25.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:18.421047Z", "level": "INFO", "module": "main", "message": "Auto-generated order 358 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:24.358792Z", "level": "INFO", "module": "main", "message": "Auto-generated order 359 - Tablet ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:24.416537Z", "level": "INFO", "module": "main", "message": "Auto-generated order 360 - History Book ($30.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:29.709062Z", "level": "INFO", "module": "main", "message": "Auto-generated order 361 - T-shirt ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:35.122972Z", "level": "INFO", "module": "main", "message": "Auto-generated order 362 - Jeans ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:35.180414Z", "level": "INFO", "module": "main", "message": "Auto-generated order 363 - Headphones ($500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:35.243065Z", "level": "INFO", "module": "main", "message": "Auto-generated order 364 - Phone ($2000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:40.308272Z", "level": "INFO", "module": "main", "message": "Auto-generated order 365 - Shoes ($180.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:45.931820Z", "level": "INFO", "module": "main", "message": "Auto-generated order 366 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:45.989213Z", "level": "INFO", "module": "main", "message": "Auto-generated order 367 - Tablet ($1200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:51.835183Z", "level": "INFO", "module": "main", "message": "Auto-generated order 368 - Phone ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:57.249942Z", "level": "INFO", "module": "main", "message": "Auto-generated order 369 - Laptop ($800.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:58:57.300294Z", "level": "INFO", "module": "main", "message": "Auto-generated order 370 - Phone ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:02.418457Z", "level": "INFO", "module": "main", "message": "Auto-generated order 371 - Jacket ($240.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:02.479590Z", "level": "INFO", "module": "main", "message": "Auto-generated order 372 - T-shirt ($20.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:02.535482Z", "level": "INFO", "module": "main", "message": "Auto-generated order 373 - Shoes ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:08.253599Z", "level": "INFO", "module": "main", "message": "Auto-generated order 374 - History Book ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:08.311682Z", "level": "INFO", "module": "main", "message": "Auto-generated order 375 - Jacket ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:14.132665Z", "level": "INFO", "module": "main", "message": "Auto-generated order 376 - Headphones ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:14.190496Z", "level": "INFO", "module": "main", "message": "Auto-generated order 377 - Jacket ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:19.575689Z", "level": "INFO", "module": "main", "message": "Auto-generated order 378 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:19.634614Z", "level": "INFO", "module": "main", "message": "Auto-generated order 379 - History Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:25.096277Z", "level": "INFO", "module": "main", "message": "Auto-generated order 380 - Python Book ($135.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:31.127258Z", "level": "INFO", "module": "main", "message": "Auto-generated order 381 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:31.184827Z", "level": "INFO", "module": "main", "message": "Auto-generated order 382 - History Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:37.137771Z", "level": "INFO", "module": "main", "message": "Auto-generated order 383 - History Book ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:37.203044Z", "level": "INFO", "module": "main", "message": "Auto-generated order 384 - Jacket ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:37.259995Z", "level": "INFO", "module": "main", "message": "Auto-generated order 385 - Charger ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:42.960987Z", "level": "INFO", "module": "main", "message": "Auto-generated order 386 - T-shirt ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:48.542064Z", "level": "INFO", "module": "main", "message": "Auto-generated order 387 - History Book ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:54.412057Z", "level": "INFO", "module": "main", "message": "Auto-generated order 388 - Jacket ($160.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T19:59:54.475201Z", "level": "INFO", "module": "main", "message": "Auto-generated order 389 - Charger ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:00.541077Z", "level": "INFO", "module": "main", "message": "Auto-generated order 390 - History Book ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:00.599577Z", "level": "INFO", "module": "main", "message": "Auto-generated order 391 - Charger ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:05.842921Z", "level": "INFO", "module": "main", "message": "Auto-generated order 392 - Jeans ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:05.900486Z", "level": "INFO", "module": "main", "message": "Auto-generated order 393 - Phone ($2500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:10.971218Z", "level": "INFO", "module": "main", "message": "Auto-generated order 394 - Headphones ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:11.027837Z", "level": "INFO", "module": "main", "message": "Auto-generated order 395 - Phone ($2500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:11.088829Z", "level": "INFO", "module": "main", "message": "Auto-generated order 396 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:16.149422Z", "level": "INFO", "module": "main", "message": "Auto-generated order 397 - Tablet ($1200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:16.207039Z", "level": "INFO", "module": "main", "message": "Auto-generated order 398 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:16.264475Z", "level": "INFO", "module": "main", "message": "Auto-generated order 399 - History Book ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:21.337231Z", "level": "INFO", "module": "main", "message": "Auto-generated order 400 - History Book ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:26.771605Z", "level": "INFO", "module": "main", "message": "Auto-generated order 401 - Phone ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:26.827613Z", "level": "INFO", "module": "main", "message": "Auto-generated order 402 - Laptop ($2400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:31.896540Z", "level": "INFO", "module": "main", "message": "Auto-generated order 403 - Charger ($25.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:31.954493Z", "level": "INFO", "module": "main", "message": "Auto-generated order 404 - Headphones ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:38.015408Z", "level": "INFO", "module": "main", "message": "Auto-generated order 405 - T-shirt ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:38.064794Z", "level": "INFO", "module": "main", "message": "Auto-generated order 406 - Cookbook ($105.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:43.122243Z", "level": "INFO", "module": "main", "message": "Auto-generated order 407 - Headphones ($500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:43.210971Z", "level": "INFO", "module": "main", "message": "Auto-generated order 408 - Novel ($25.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:49.181270Z", "level": "INFO", "module": "main", "message": "Auto-generated order 409 - Charger ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:49.229123Z", "level": "INFO", "module": "main", "message": "Auto-generated order 410 - Jacket ($320.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:54.293855Z", "level": "INFO", "module": "main", "message": "Auto-generated order 411 - Jeans ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:54.352035Z", "level": "INFO", "module": "main", "message": "Auto-generated order 412 - Cookbook ($70.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:54.409898Z", "level": "INFO", "module": "main", "message": "Auto-generated order 413 - Laptop ($3200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:59.893935Z", "level": "INFO", "module": "main", "message": "Auto-generated order 414 - Jacket ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:00:59.952327Z", "level": "INFO", "module": "main", "message": "Auto-generated order 415 - Tablet ($900.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:05.011457Z", "level": "INFO", "module": "main", "message": "Auto-generated order 416 - Jeans ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:10.987498Z", "level": "INFO", "module": "main", "message": "Auto-generated order 417 - Python Book ($180.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:11.043828Z", "level": "INFO", "module": "main", "message": "Auto-generated order 418 - Python Book ($180.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:11.101341Z", "level": "INFO", "module": "main", "message": "Auto-generated order 419 - T-shirt ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:16.160077Z", "level": "INFO", "module": "main", "message": "Auto-generated order 420 - Jeans ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:16.220479Z", "level": "INFO", "module": "main", "message": "Auto-generated order 421 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:21.274610Z", "level": "INFO", "module": "main", "message": "Auto-generated order 422 - Charger ($25.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:26.328306Z", "level": "INFO", "module": "main", "message": "Auto-generated order 423 - Charger ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:31.381555Z", "level": "INFO", "module": "main", "message": "Auto-generated order 424 - Laptop ($1600.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:36.446168Z", "level": "INFO", "module": "main", "message": "Auto-generated order 425 - Phone ($1000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:36.499528Z", "level": "INFO", "module": "main", "message": "Auto-generated order 426 - History Book ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:36.560802Z", "level": "INFO", "module": "main", "message": "Auto-generated order 427 - Cookbook ($70.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:42.121956Z", "level": "INFO", "module": "main", "message": "Auto-generated order 428 - Charger ($25.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:47.188409Z", "level": "INFO", "module": "main", "message": "Auto-generated order 429 - Headphones ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:47.251170Z", "level": "INFO", "module": "main", "message": "Auto-generated order 430 - Headphones ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:52.319177Z", "level": "INFO", "module": "main", "message": "Auto-generated order 431 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:57.527872Z", "level": "INFO", "module": "main", "message": "Auto-generated order 432 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:57.585098Z", "level": "INFO", "module": "main", "message": "Auto-generated order 433 - Tablet ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:01:57.642676Z", "level": "INFO", "module": "main", "message": "Auto-generated order 434 - Headphones ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:03.026475Z", "level": "INFO", "module": "main", "message": "Auto-generated order 435 - Cookbook ($70.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:03.086890Z", "level": "INFO", "module": "main", "message": "Auto-generated order 436 - Headphones ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:08.554105Z", "level": "INFO", "module": "main", "message": "Auto-generated order 437 - Jacket ($160.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:08.617818Z", "level": "INFO", "module": "main", "message": "Auto-generated order 438 - History Book ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:08.669577Z", "level": "INFO", "module": "main", "message": "Auto-generated order 439 - Hat ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:13.878053Z", "level": "INFO", "module": "main", "message": "Auto-generated order 440 - Headphones ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:19.037621Z", "level": "INFO", "module": "main", "message": "Auto-generated order 441 - History Book ($30.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:19.531898Z", "level": "INFO", "module": "main", "message": "Auto-generated order 442 - History Book ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:19.588734Z", "level": "INFO", "module": "main", "message": "Auto-generated order 443 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:25.248661Z", "level": "INFO", "module": "main", "message": "Auto-generated order 444 - Hat ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:31.309366Z", "level": "INFO", "module": "main", "message": "Auto-generated order 445 - Novel ($25.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:31.365372Z", "level": "INFO", "module": "main", "message": "Auto-generated order 446 - Shoes ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:37.140926Z", "level": "INFO", "module": "main", "message": "Auto-generated order 447 - Novel ($25.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:37.198315Z", "level": "INFO", "module": "main", "message": "Auto-generated order 448 - Novel ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:43.306600Z", "level": "INFO", "module": "main", "message": "Auto-generated order 449 - Laptop ($2400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:43.363284Z", "level": "INFO", "module": "main", "message": "Auto-generated order 450 - T-shirt ($40.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:43.420489Z", "level": "INFO", "module": "main", "message": "Auto-generated order 451 - Jeans ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:48.491307Z", "level": "INFO", "module": "main", "message": "Auto-generated order 452 - Python Book ($45.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:48.548388Z", "level": "INFO", "module": "main", "message": "Auto-generated order 453 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:53.845200Z", "level": "INFO", "module": "main", "message": "Auto-generated order 454 - Jacket ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:53.912114Z", "level": "INFO", "module": "main", "message": "Auto-generated order 455 - Jeans ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:53.961066Z", "level": "INFO", "module": "main", "message": "Auto-generated order 456 - T-shirt ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:59.468281Z", "level": "INFO", "module": "main", "message": "Auto-generated order 457 - Charger ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:02:59.525035Z", "level": "INFO", "module": "main", "message": "Auto-generated order 458 - Laptop ($800.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:04.850132Z", "level": "INFO", "module": "main", "message": "Auto-generated order 459 - Headphones ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:04.907624Z", "level": "INFO", "module": "main", "message": "Auto-generated order 460 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:09.964949Z", "level": "INFO", "module": "main", "message": "Auto-generated order 461 - Charger ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:10.055632Z", "level": "INFO", "module": "main", "message": "Auto-generated order 462 - Tablet ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:15.970469Z", "level": "INFO", "module": "main", "message": "Auto-generated order 463 - Charger ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:21.237875Z", "level": "INFO", "module": "main", "message": "Auto-generated order 464 - Tablet ($900.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:21.295401Z", "level": "INFO", "module": "main", "message": "Auto-generated order 465 - History Book ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:26.841014Z", "level": "INFO", "module": "main", "message": "Auto-generated order 466 - Charger ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:32.241447Z", "level": "INFO", "module": "main", "message": "Auto-generated order 467 - Headphones ($500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:32.303845Z", "level": "INFO", "module": "main", "message": "Auto-generated order 468 - Laptop ($1600.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:32.356702Z", "level": "INFO", "module": "main", "message": "Auto-generated order 469 - Novel ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:37.487714Z", "level": "INFO", "module": "main", "message": "Auto-generated order 470 - Jeans ($250.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:43.041957Z", "level": "INFO", "module": "main", "message": "Auto-generated order 471 - Cookbook ($175.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:43.100883Z", "level": "INFO", "module": "main", "message": "Auto-generated order 472 - Cookbook ($105.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:43.159723Z", "level": "INFO", "module": "main", "message": "Auto-generated order 473 - Laptop ($2400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:48.477843Z", "level": "INFO", "module": "main", "message": "Auto-generated order 474 - Hat ($45.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:53.804206Z", "level": "INFO", "module": "main", "message": "Auto-generated order 475 - Tablet ($600.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:53.863831Z", "level": "INFO", "module": "main", "message": "Auto-generated order 476 - Phone ($2500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:53.920495Z", "level": "INFO", "module": "main", "message": "Auto-generated order 477 - Cookbook ($70.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:59.149859Z", "level": "INFO", "module": "main", "message": "Auto-generated order 478 - Tablet ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:59.201329Z", "level": "INFO", "module": "main", "message": "Auto-generated order 479 - Phone ($2000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:03:59.260593Z", "level": "INFO", "module": "main", "message": "Auto-generated order 480 - Novel ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:04:04.439388Z", "level": "INFO", "module": "main", "message": "Auto-generated order 481 - History Book ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:19.917754Z", "level": "INFO", "module": "main", "message": "Logging to file: /app/logs/app.log", "pathname": "/app/app/main.py", "lineno": 66}
+{"timestamp": "2026-06-29T20:45:19.923553Z", "level": "INFO", "module": "main", "message": "Load generator started, creating orders every 5 seconds", "pathname": "/app/app/main.py", "lineno": 253}
+{"timestamp": "2026-06-29T20:45:20.867064Z", "level": "INFO", "module": "main", "message": "Auto-generated order 482 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:20.922342Z", "level": "INFO", "module": "main", "message": "Auto-generated order 483 - Phone ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:20.973540Z", "level": "INFO", "module": "main", "message": "Auto-generated order 484 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:26.133041Z", "level": "INFO", "module": "main", "message": "Auto-generated order 485 - Python Book ($180.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:26.191532Z", "level": "INFO", "module": "main", "message": "Auto-generated order 486 - Jeans ($250.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:26.248230Z", "level": "INFO", "module": "main", "message": "Auto-generated order 487 - History Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:31.539329Z", "level": "INFO", "module": "main", "message": "Auto-generated order 488 - Jeans ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:37.509310Z", "level": "INFO", "module": "main", "message": "Auto-generated order 489 - Laptop ($2400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:43.141313Z", "level": "INFO", "module": "main", "message": "Auto-generated order 490 - Tablet ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:43.203597Z", "level": "INFO", "module": "main", "message": "Auto-generated order 491 - History Book ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:48.279027Z", "level": "INFO", "module": "main", "message": "Auto-generated order 492 - Python Book ($180.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:48.337521Z", "level": "INFO", "module": "main", "message": "Auto-generated order 493 - Laptop ($4000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:53.767023Z", "level": "INFO", "module": "main", "message": "Auto-generated order 494 - Charger ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:53.825022Z", "level": "INFO", "module": "main", "message": "Auto-generated order 495 - T-shirt ($40.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:53.882221Z", "level": "INFO", "module": "main", "message": "Auto-generated order 496 - Novel ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:54.531213Z", "level": "INFO", "module": "main", "message": "Root endpoint called", "pathname": "/app/app/main.py", "lineno": 107}
+{"timestamp": "2026-06-29T20:45:59.709516Z", "level": "INFO", "module": "main", "message": "Auto-generated order 497 - Novel ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:59.764962Z", "level": "INFO", "module": "main", "message": "Auto-generated order 498 - T-shirt ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:45:59.821753Z", "level": "INFO", "module": "main", "message": "Auto-generated order 499 - Headphones ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:04.875825Z", "level": "INFO", "module": "main", "message": "Auto-generated order 500 - History Book ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:04.944450Z", "level": "INFO", "module": "main", "message": "Auto-generated order 501 - Novel ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:05.011786Z", "level": "INFO", "module": "main", "message": "Auto-generated order 502 - History Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:05.777946Z", "level": "INFO", "module": "main", "message": "Filling database with 5 orders", "pathname": "/app/app/main.py", "lineno": 153}
+{"timestamp": "2026-06-29T20:46:05.832760Z", "level": "INFO", "module": "main", "message": "Database filled: total=507, avg=361.66", "pathname": "/app/app/main.py", "lineno": 161}
+{"timestamp": "2026-06-29T20:46:10.082269Z", "level": "INFO", "module": "main", "message": "Auto-generated order 508 - Novel ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:15.143519Z", "level": "INFO", "module": "main", "message": "Auto-generated order 509 - Laptop ($800.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:15.200985Z", "level": "INFO", "module": "main", "message": "Auto-generated order 510 - Jacket ($240.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:20.266999Z", "level": "INFO", "module": "main", "message": "Auto-generated order 511 - Novel ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:25.953588Z", "level": "INFO", "module": "main", "message": "Auto-generated order 512 - Python Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:26.011510Z", "level": "INFO", "module": "main", "message": "Auto-generated order 513 - Cookbook ($105.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:26.068534Z", "level": "INFO", "module": "main", "message": "Auto-generated order 514 - Tablet ($900.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:26.240115Z", "level": "INFO", "module": "main", "message": "Stats requested: total=514, avg=361.27", "pathname": "/app/app/main.py", "lineno": 145}
+{"timestamp": "2026-06-29T20:46:31.702862Z", "level": "INFO", "module": "main", "message": "Auto-generated order 515 - Jacket ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:31.761391Z", "level": "INFO", "module": "main", "message": "Auto-generated order 516 - Laptop ($800.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:31.818787Z", "level": "INFO", "module": "main", "message": "Auto-generated order 517 - Headphones ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:37.250547Z", "level": "INFO", "module": "main", "message": "Auto-generated order 518 - Charger ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:37.307782Z", "level": "INFO", "module": "main", "message": "Auto-generated order 519 - Python Book ($225.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:42.943993Z", "level": "INFO", "module": "main", "message": "Auto-generated order 520 - Charger ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:42.994454Z", "level": "INFO", "module": "main", "message": "Auto-generated order 521 - Headphones ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:43.057239Z", "level": "INFO", "module": "main", "message": "Auto-generated order 522 - Jacket ($160.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:43.565457Z", "level": "INFO", "module": "main", "message": "Top items requested: 5 items", "pathname": "/app/app/main.py", "lineno": 174}
+{"timestamp": "2026-06-29T20:46:48.387340Z", "level": "INFO", "module": "main", "message": "Auto-generated order 523 - Hat ($30.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:48.444128Z", "level": "INFO", "module": "main", "message": "Auto-generated order 524 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:53.531849Z", "level": "INFO", "module": "main", "message": "Auto-generated order 525 - Jeans ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:56.019622Z", "level": "WARNING", "module": "main", "message": "Random error triggered in /orders/generate", "pathname": "/app/app/main.py", "lineno": 114}
+{"timestamp": "2026-06-29T20:46:56.020291Z", "level": "WARNING", "module": "main", "message": "HTTP error 500 on /orders/generate", "pathname": "/app/app/main.py", "lineno": 92}
+{"timestamp": "2026-06-29T20:46:56.916975Z", "level": "INFO", "module": "main", "message": "Order created: 526 - Cookbook ($175.0)", "pathname": "/app/app/main.py", "lineno": 135}
+{"timestamp": "2026-06-29T20:46:56.983354Z", "level": "INFO", "module": "main", "message": "Order created: 527 - Laptop ($4000.0)", "pathname": "/app/app/main.py", "lineno": 135}
+{"timestamp": "2026-06-29T20:46:57.035694Z", "level": "INFO", "module": "main", "message": "Order created: 528 - Cookbook ($105.0)", "pathname": "/app/app/main.py", "lineno": 135}
+{"timestamp": "2026-06-29T20:46:57.099057Z", "level": "INFO", "module": "main", "message": "Order created: 529 - Phone ($2000.0)", "pathname": "/app/app/main.py", "lineno": 135}
+{"timestamp": "2026-06-29T20:46:58.606941Z", "level": "INFO", "module": "main", "message": "Auto-generated order 530 - Hat ($45.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:58.655801Z", "level": "INFO", "module": "main", "message": "Auto-generated order 531 - Shoes ($240.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:46:58.714240Z", "level": "INFO", "module": "main", "message": "Auto-generated order 532 - T-shirt ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:04.656275Z", "level": "INFO", "module": "main", "message": "Auto-generated order 533 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:04.714320Z", "level": "INFO", "module": "main", "message": "Auto-generated order 534 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:04.770806Z", "level": "INFO", "module": "main", "message": "Auto-generated order 535 - Phone ($2000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:07.656862Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T20:47:07.658464Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T20:47:07.659631Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T20:47:07.660677Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T20:47:07.661623Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T20:47:07.662676Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T20:47:07.663767Z", "level": "WARNING", "module": "main", "message": "Healthcheck slow response, sleeping for 4.67s", "pathname": "/app/app/main.py", "lineno": 206}
+{"timestamp": "2026-06-29T20:47:10.233237Z", "level": "INFO", "module": "main", "message": "Auto-generated order 536 - T-shirt ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:10.289191Z", "level": "INFO", "module": "main", "message": "Auto-generated order 537 - Tablet ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:12.336251Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=4.672s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T20:47:12.342252Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T20:47:12.344280Z", "level": "WARNING", "module": "main", "message": "Healthcheck slow response, sleeping for 2.90s", "pathname": "/app/app/main.py", "lineno": 206}
+{"timestamp": "2026-06-29T20:47:15.249646Z", "level": "WARNING", "module": "main", "message": "Healthcheck returning 503 (unhealthy)", "pathname": "/app/app/main.py", "lineno": 211}
+{"timestamp": "2026-06-29T20:47:15.250699Z", "level": "WARNING", "module": "main", "message": "HTTP error 503 on /health", "pathname": "/app/app/main.py", "lineno": 92}
+{"timestamp": "2026-06-29T20:47:16.279872Z", "level": "INFO", "module": "main", "message": "Healthcheck OK, duration=0.000s", "pathname": "/app/app/main.py", "lineno": 221}
+{"timestamp": "2026-06-29T20:47:16.336948Z", "level": "INFO", "module": "main", "message": "Auto-generated order 538 - Charger ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:21.415756Z", "level": "INFO", "module": "main", "message": "Auto-generated order 539 - Jacket ($160.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:21.473495Z", "level": "INFO", "module": "main", "message": "Auto-generated order 540 - Charger ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:21.530684Z", "level": "INFO", "module": "main", "message": "Auto-generated order 541 - Headphones ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:26.922523Z", "level": "INFO", "module": "main", "message": "Auto-generated order 542 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:29.828133Z", "level": "WARNING", "module": "main", "message": "Slow response triggered, sleeping for 6.76s", "pathname": "/app/app/main.py", "lineno": 190}
+{"timestamp": "2026-06-29T20:47:32.005759Z", "level": "INFO", "module": "main", "message": "Auto-generated order 543 - Hat ($45.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:32.083142Z", "level": "INFO", "module": "main", "message": "Auto-generated order 544 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:37.171264Z", "level": "INFO", "module": "main", "message": "Auto-generated order 545 - Cookbook ($35.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:37.226244Z", "level": "INFO", "module": "main", "message": "Auto-generated order 546 - Tablet ($900.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:42.728847Z", "level": "INFO", "module": "main", "message": "Auto-generated order 547 - Jeans ($250.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:46.052237Z", "level": "CRITICAL", "module": "main", "message": "Crash endpoint called, exiting process...", "pathname": "/app/app/main.py", "lineno": 183}
+{"timestamp": "2026-06-29T20:47:46.053622Z", "level": "ERROR", "module": "main", "message": "Unhandled exception: No response returned.", "pathname": "/app/app/main.py", "lineno": 96, "exception": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py\", line 78, in call_next\n    message = await recv_stream.receive()\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py\", line 98, in receive\n    return self.receive_nowait()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py\", line 91, in receive_nowait\n    raise EndOfStream\nanyio.EndOfStream\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/app/app/main.py\", line 89, in monitor_requests\n    response = await call_next(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py\", line 85, in call_next\n    raise RuntimeError(\"No response returned.\")\nRuntimeError: No response returned."}
+{"timestamp": "2026-06-29T20:47:47.057632Z", "level": "INFO", "module": "main", "message": "Logging to file: /app/logs/app.log", "pathname": "/app/app/main.py", "lineno": 66}
+{"timestamp": "2026-06-29T20:47:47.063773Z", "level": "INFO", "module": "main", "message": "Load generator started, creating orders every 5 seconds", "pathname": "/app/app/main.py", "lineno": 253}
+{"timestamp": "2026-06-29T20:47:47.874051Z", "level": "INFO", "module": "main", "message": "Auto-generated order 548 - Cookbook ($175.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:52.940242Z", "level": "INFO", "module": "main", "message": "Auto-generated order 549 - Hat ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:58.370585Z", "level": "INFO", "module": "main", "message": "Auto-generated order 550 - Tablet ($900.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:47:58.438585Z", "level": "INFO", "module": "main", "message": "Auto-generated order 551 - Cookbook ($70.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:03.509231Z", "level": "INFO", "module": "main", "message": "Auto-generated order 552 - T-shirt ($20.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:03.560849Z", "level": "INFO", "module": "main", "message": "Auto-generated order 553 - Novel ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:08.716354Z", "level": "INFO", "module": "main", "message": "Auto-generated order 554 - Phone ($2000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:08.773947Z", "level": "INFO", "module": "main", "message": "Auto-generated order 555 - Shoes ($180.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:14.148629Z", "level": "INFO", "module": "main", "message": "Auto-generated order 556 - Tablet ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:19.682790Z", "level": "INFO", "module": "main", "message": "Auto-generated order 557 - T-shirt ($40.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:19.741163Z", "level": "INFO", "module": "main", "message": "Auto-generated order 558 - Shoes ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:19.798181Z", "level": "INFO", "module": "main", "message": "Auto-generated order 559 - Novel ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:25.012302Z", "level": "INFO", "module": "main", "message": "Auto-generated order 560 - Novel ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:30.404759Z", "level": "INFO", "module": "main", "message": "Auto-generated order 561 - Jacket ($240.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:30.462466Z", "level": "INFO", "module": "main", "message": "Auto-generated order 562 - Headphones ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:35.636620Z", "level": "INFO", "module": "main", "message": "Auto-generated order 563 - Jacket ($240.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:40.745716Z", "level": "INFO", "module": "main", "message": "Auto-generated order 564 - Shoes ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:46.034870Z", "level": "INFO", "module": "main", "message": "Auto-generated order 565 - Tablet ($900.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:46.099943Z", "level": "INFO", "module": "main", "message": "Auto-generated order 566 - Charger ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:51.544160Z", "level": "INFO", "module": "main", "message": "Auto-generated order 567 - History Book ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:48:57.729880Z", "level": "INFO", "module": "main", "message": "Auto-generated order 568 - History Book ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:03.058242Z", "level": "INFO", "module": "main", "message": "Auto-generated order 569 - Jacket ($160.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:03.115737Z", "level": "INFO", "module": "main", "message": "Auto-generated order 570 - Phone ($1000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:03.173590Z", "level": "INFO", "module": "main", "message": "Auto-generated order 571 - Tablet ($600.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:09.111496Z", "level": "INFO", "module": "main", "message": "Auto-generated order 572 - Tablet ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:09.167596Z", "level": "INFO", "module": "main", "message": "Auto-generated order 573 - Python Book ($225.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:14.631428Z", "level": "INFO", "module": "main", "message": "Auto-generated order 574 - Jeans ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:14.681255Z", "level": "INFO", "module": "main", "message": "Auto-generated order 575 - Tablet ($1200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:14.744446Z", "level": "INFO", "module": "main", "message": "Auto-generated order 576 - Laptop ($1600.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:20.119839Z", "level": "INFO", "module": "main", "message": "Auto-generated order 577 - Hat ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:20.177992Z", "level": "INFO", "module": "main", "message": "Auto-generated order 578 - T-shirt ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:20.234437Z", "level": "INFO", "module": "main", "message": "Auto-generated order 579 - Novel ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:25.975702Z", "level": "INFO", "module": "main", "message": "Auto-generated order 580 - Python Book ($135.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:26.036430Z", "level": "INFO", "module": "main", "message": "Auto-generated order 581 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:26.093443Z", "level": "INFO", "module": "main", "message": "Auto-generated order 582 - Charger ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:31.166021Z", "level": "INFO", "module": "main", "message": "Auto-generated order 583 - Headphones ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:31.221761Z", "level": "INFO", "module": "main", "message": "Auto-generated order 584 - Jacket ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:31.279389Z", "level": "INFO", "module": "main", "message": "Auto-generated order 585 - Tablet ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:36.363965Z", "level": "INFO", "module": "main", "message": "Auto-generated order 586 - T-shirt ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:36.421429Z", "level": "INFO", "module": "main", "message": "Auto-generated order 587 - Tablet ($600.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:41.565919Z", "level": "INFO", "module": "main", "message": "Auto-generated order 588 - Headphones ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:41.621102Z", "level": "INFO", "module": "main", "message": "Auto-generated order 589 - Python Book ($180.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:41.679181Z", "level": "INFO", "module": "main", "message": "Auto-generated order 590 - T-shirt ($20.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:47.155476Z", "level": "INFO", "module": "main", "message": "Auto-generated order 591 - Laptop ($1600.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:52.223725Z", "level": "INFO", "module": "main", "message": "Auto-generated order 592 - Jacket ($320.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:57.295986Z", "level": "INFO", "module": "main", "message": "Auto-generated order 593 - Novel ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:57.353563Z", "level": "INFO", "module": "main", "message": "Auto-generated order 594 - History Book ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:49:57.410851Z", "level": "INFO", "module": "main", "message": "Auto-generated order 595 - Hat ($30.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:03.295530Z", "level": "INFO", "module": "main", "message": "Auto-generated order 596 - Phone ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:03.797224Z", "level": "INFO", "module": "main", "message": "Auto-generated order 597 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:03.853814Z", "level": "INFO", "module": "main", "message": "Auto-generated order 598 - Cookbook ($175.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:09.431122Z", "level": "INFO", "module": "main", "message": "Auto-generated order 599 - Novel ($25.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:09.496931Z", "level": "INFO", "module": "main", "message": "Auto-generated order 600 - History Book ($150.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:09.563377Z", "level": "INFO", "module": "main", "message": "Auto-generated order 601 - Charger ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:15.109735Z", "level": "INFO", "module": "main", "message": "Auto-generated order 602 - History Book ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:15.168807Z", "level": "INFO", "module": "main", "message": "Auto-generated order 603 - Python Book ($225.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:20.640384Z", "level": "INFO", "module": "main", "message": "Auto-generated order 604 - Shoes ($180.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:25.874490Z", "level": "INFO", "module": "main", "message": "Auto-generated order 605 - Jeans ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:25.934074Z", "level": "INFO", "module": "main", "message": "Auto-generated order 606 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:25.996953Z", "level": "INFO", "module": "main", "message": "Auto-generated order 607 - Tablet ($1500.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:31.747965Z", "level": "INFO", "module": "main", "message": "Auto-generated order 608 - Cookbook ($105.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:37.219329Z", "level": "INFO", "module": "main", "message": "Auto-generated order 609 - Novel ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:37.288653Z", "level": "INFO", "module": "main", "message": "Auto-generated order 610 - T-shirt ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:42.545698Z", "level": "INFO", "module": "main", "message": "Auto-generated order 611 - Python Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:42.604096Z", "level": "INFO", "module": "main", "message": "Auto-generated order 612 - Laptop ($2400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:42.659890Z", "level": "INFO", "module": "main", "message": "Auto-generated order 613 - History Book ($120.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:48.303464Z", "level": "INFO", "module": "main", "message": "Auto-generated order 614 - Laptop ($2400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:48.363858Z", "level": "INFO", "module": "main", "message": "Auto-generated order 615 - Laptop ($1600.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:48.419861Z", "level": "INFO", "module": "main", "message": "Auto-generated order 616 - Hat ($15.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:53.639630Z", "level": "INFO", "module": "main", "message": "Auto-generated order 617 - History Book ($30.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:53.696736Z", "level": "INFO", "module": "main", "message": "Auto-generated order 618 - Headphones ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:53.761011Z", "level": "INFO", "module": "main", "message": "Auto-generated order 619 - Laptop ($4000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:58.846760Z", "level": "INFO", "module": "main", "message": "Auto-generated order 620 - Python Book ($180.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:58.908180Z", "level": "INFO", "module": "main", "message": "Auto-generated order 621 - T-shirt ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:50:58.965423Z", "level": "INFO", "module": "main", "message": "Auto-generated order 622 - Cookbook ($105.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:04.196362Z", "level": "INFO", "module": "main", "message": "Auto-generated order 623 - Novel ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:04.252284Z", "level": "INFO", "module": "main", "message": "Auto-generated order 624 - Jeans ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:09.355568Z", "level": "INFO", "module": "main", "message": "Auto-generated order 625 - Novel ($75.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:09.414904Z", "level": "INFO", "module": "main", "message": "Auto-generated order 626 - Jeans ($50.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:09.471703Z", "level": "INFO", "module": "main", "message": "Auto-generated order 627 - Tablet ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:14.791331Z", "level": "INFO", "module": "main", "message": "Auto-generated order 628 - Jacket ($400.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:14.842353Z", "level": "INFO", "module": "main", "message": "Auto-generated order 629 - Shoes ($60.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:19.939519Z", "level": "INFO", "module": "main", "message": "Auto-generated order 630 - Laptop ($4000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:19.997444Z", "level": "INFO", "module": "main", "message": "Auto-generated order 631 - Cookbook ($105.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:25.261386Z", "level": "INFO", "module": "main", "message": "Auto-generated order 632 - T-shirt ($20.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:25.325702Z", "level": "INFO", "module": "main", "message": "Auto-generated order 633 - Jacket ($80.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:31.204130Z", "level": "INFO", "module": "main", "message": "Auto-generated order 634 - Shoes ($240.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:31.262538Z", "level": "INFO", "module": "main", "message": "Auto-generated order 635 - Cookbook ($105.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:37.187103Z", "level": "INFO", "module": "main", "message": "Auto-generated order 636 - Python Book ($90.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:42.401913Z", "level": "INFO", "module": "main", "message": "Auto-generated order 637 - Novel ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:42.459674Z", "level": "INFO", "module": "main", "message": "Auto-generated order 638 - Tablet ($300.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:42.521962Z", "level": "INFO", "module": "main", "message": "Auto-generated order 639 - Laptop ($800.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:47.933677Z", "level": "INFO", "module": "main", "message": "Auto-generated order 640 - Novel ($125.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:53.193306Z", "level": "INFO", "module": "main", "message": "Auto-generated order 641 - Phone ($1000.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:53.243960Z", "level": "INFO", "module": "main", "message": "Auto-generated order 642 - Jeans ($200.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:51:58.393202Z", "level": "INFO", "module": "main", "message": "Auto-generated order 643 - Cookbook ($175.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:52:04.442804Z", "level": "INFO", "module": "main", "message": "Auto-generated order 644 - Cookbook ($140.0)", "pathname": "/app/app/main.py", "lineno": 244}
+{"timestamp": "2026-06-29T20:52:04.503290Z", "level": "INFO", "module": "main", "message": "Auto-generated order 645 - Jeans ($100.0)", "pathname": "/app/app/main.py", "lineno": 244}

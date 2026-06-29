@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - FASTAPI_ENV=development
+      - ENABLE_LOAD_GENERATOR=true
+      - LOG_FILE=/app/logs/app.log
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
